@@ -33,11 +33,10 @@ header {
     justify-content: space-between;
     align-items: center;
     padding: 20px 60px;
-    background-color: #E6EDE6;
+    background-color: #A5C3DD;
 }
 
 .logo img {
-    border-radius: 50%;
     padding: 10px;
 }
 
@@ -50,12 +49,12 @@ nav ul {
 nav a {
     font-weight: 900;
     font-size: 24px;
-    color: #6E8B71;
+    color: #ffffff;
     transition: color 0.3s;
 }
 
 nav a:hover {
-    color: #3d5a4c;
+    color: #145d7a;
 }
 
 /* Hero Section */
@@ -64,13 +63,12 @@ nav a:hover {
     justify-content: center;
     align-items: center;
     padding: 0px 60px;
-    background-color: #f5f3ed;
+    background-color: #F0FAFE;
     position: relative;
 }
 
 .hero img {
-    max-width: 886px;
-    width: 100%;
+    width: 491px;
 }
 
 .hero-text {
@@ -87,7 +85,7 @@ nav a:hover {
 /* About Section */
 .about {
     padding: 80px 60px;
-    background-color: #f5f3ed;
+    background-color: #F0FAFE;
 }
 
 .about h2 {
@@ -96,6 +94,11 @@ nav a:hover {
     margin-bottom: 30px;
     color: #384538;
     font-weight: 700;
+}
+
+.about-name {
+    text-align: center;
+    font-size: 25px;
 }
 
 .about-intro {
@@ -109,7 +112,7 @@ nav a:hover {
 
 .about-details {
     display: grid;
-    grid-template-columns: repeat(4, 1fr);
+    grid-template-columns: repeat(2, 1fr);
     gap: 30px;
     max-width: 1200px;
     margin: 0 auto;
@@ -152,7 +155,7 @@ nav a:hover {
 /* Project Section */
 .project {
     padding: 80px 60px;
-    background-color: #f5f3ed;
+    background-color: #E6F7FD;
 }
 
 .project h2 {
@@ -200,7 +203,7 @@ nav a:hover {
 /* Contact Section */
 .contact {
     padding: 80px 60px;
-    background-color: #f5f3ed;
+    background-color: #D7F4FF;
 }
 
 .contact h2 {
@@ -214,7 +217,7 @@ nav a:hover {
 
 .contact-container {
     display: grid;
-    grid-template-columns: repeat(2, 1fr);
+    grid-template-columns: repeat(3, 1fr);
     background-color: #fff;
     border-radius: 8px;
     padding: 20px;
@@ -243,6 +246,17 @@ nav a:hover {
     position: relative;
 }
 
+.contact-item li button {
+    font-size: 14px;
+    font-weight: 700;
+    color: #fff;
+    background-color: #62A3DC;
+    padding: 4px 20px;
+    border: 0;
+    border-radius: 4px;
+    position: relative;
+}
+
 .contact-item li::before {
     content: "•";
     position: absolute;
@@ -261,7 +275,7 @@ nav a:hover {
 
 /* Footer */
 footer {
-    background-color: #3d5a4c;
+    background-color: #A5C3DD;
     color: rgba(255, 255, 255, 0.6);
     text-align: left;
     padding: 30px 60px;
